@@ -9,6 +9,7 @@
 [Fault Tolerance](./Fault%20Tolerance/fault_tolerance.md)     
 [HTTP](./HTTP/http.md)       
 [Latency](./Latency/latency.md)    
+[Leader Election](./Leader_Election/leader_electin.md)       
 [UDF](./unidirectional-data-flow)    
 [OOP](./OOP/Object%20Oriented%20Programming.md)    
 [POP](./POP/Protocol-Oriented%20Programming.md)    
